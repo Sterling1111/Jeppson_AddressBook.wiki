@@ -15,6 +15,7 @@ The project contains the following classes(excluding test classes): AddressEntry
 ## D.3) Removal of an Entry by the User
 ![](https://github.com/Sterling1111/Jeppson_AddressBook/blob/master/AddressBookScreenShot5.png)
 ## D.4) Finding of an Entry by the User
+![](https://github.com/Sterling1111/Jeppson_AddressBook/blob/master/AddressBookScreenShot6.png)
 # Commit History
 # Demonstrate Project
 https://youtu.be/50smrMqK-nU
