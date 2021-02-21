@@ -1,4 +1,4 @@
-![What the hell is this?](https://github.com/Sterling1111/Jeppson_AddressBook/blob/master/AddressBookScreenShot.png)# Description
+# Description
 ## State of System 
 All classes in the project which directly implement the project work as the directions require. The test classes which required a comparison of output to verify their correctness had a problem. The assertEquals method would fail but when I looked at the difference they were identical. The fix was to replace a seemingly random number of /n with /r/n(Some operating specific problem). Unless there is a solution to this problem testing functions by comparing a text output is not practical. It may also explain if the tests fail when run on another computer although they work on mine. 
 ## List of Classes 
@@ -6,7 +6,7 @@ The project contains the following classes(excluding test classes): AddressEntry
 # JavaDoc URL
 # UML/Design
 # Working ScreenShots
-https://drive.google.com/drive/folders/1olSlsouSV8N6LIiT17Dh762ds-lzXC2c?usp=sharing
+![](https://github.com/Sterling1111/Jeppson_AddressBook/blob/master/AddressBookScreenShot.png)
 # Commit History
 # Demonstrate Project
 https://youtu.be/50smrMqK-nU
