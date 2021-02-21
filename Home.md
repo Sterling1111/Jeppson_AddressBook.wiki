@@ -6,7 +6,9 @@ The project contains the following classes(excluding test classes): AddressEntry
 # JavaDoc URL
 # UML/Design
 # Working ScreenShots
+## D.1) Reading in Entries from a File
 ![](https://github.com/Sterling1111/Jeppson_AddressBook/blob/master/AddressBookScreenShot.png)
+![](https://github.com/Sterling1111/Jeppson_AddressBook/blob/master/AddressBookScreenShot2.png)
 # Commit History
 # Demonstrate Project
 https://youtu.be/50smrMqK-nU
