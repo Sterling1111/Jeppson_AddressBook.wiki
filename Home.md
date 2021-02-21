@@ -9,6 +9,9 @@ The project contains the following classes(excluding test classes): AddressEntry
 ## D.1) Reading in Entries from a File
 ![](https://github.com/Sterling1111/Jeppson_AddressBook/blob/master/AddressBookScreenShot.png)
 ![](https://github.com/Sterling1111/Jeppson_AddressBook/blob/master/AddressBookScreenShot2.png)
+## D.2) Addition of an Entry by the User
+## D.3) Removal of an Entry by the User
+## D.4) Finding of an Entry by the User
 # Commit History
 # Demonstrate Project
 https://youtu.be/50smrMqK-nU
