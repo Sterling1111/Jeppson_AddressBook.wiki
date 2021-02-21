@@ -9,15 +9,15 @@ https://drive.google.com/drive/folders/1olSlsouSV8N6LIiT17Dh762ds-lzXC2c?usp=sha
 ![](https://github.com/Sterling1111/Jeppson_AddressBook/blob/master/CS401Project1UML.png)
 # Working Screenshots
 https://drive.google.com/drive/folders/1olSlsouSV8N6LIiT17Dh762ds-lzXC2c?usp=sharing
-## D.1) Reading in Entries from a File
+## Reading in Entries from a File
 ![](https://github.com/Sterling1111/Jeppson_AddressBook/blob/master/AddressBookScreenShot.png)
 ![](https://github.com/Sterling1111/Jeppson_AddressBook/blob/master/AddressBookScreenShot2.png)
-## D.2) Addition of an Entry by the User
+## Addition of an Entry by the User
 ![](https://github.com/Sterling1111/Jeppson_AddressBook/blob/master/AddressBookScreenShot3.png)
 ![](https://github.com/Sterling1111/Jeppson_AddressBook/blob/master/AddressBookScreenShot4.png)
-## D.3) Removal of an Entry by the User
+## Removal of an Entry by the User
 ![](https://github.com/Sterling1111/Jeppson_AddressBook/blob/master/AddressBookScreenShot5.png)
-## D.4) Finding of an Entry by the User
+## Finding of an Entry by the User
 ![](https://github.com/Sterling1111/Jeppson_AddressBook/blob/master/AddressBookScreenShot6.png)
 # Commit History
 # Demonstrate Project
