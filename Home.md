@@ -10,6 +10,7 @@ The project contains the following classes(excluding test classes): AddressEntry
 ![](https://github.com/Sterling1111/Jeppson_AddressBook/blob/master/AddressBookScreenShot.png)
 ![](https://github.com/Sterling1111/Jeppson_AddressBook/blob/master/AddressBookScreenShot2.png)
 ## D.2) Addition of an Entry by the User
+![](https://github.com/Sterling1111/Jeppson_AddressBook/blob/master/AddressBookScreenShot3.png)
 ## D.3) Removal of an Entry by the User
 ## D.4) Finding of an Entry by the User
 # Commit History
